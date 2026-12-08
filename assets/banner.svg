@@ -1,0 +1,114 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="420" viewBox="0 0 1280 420" role="img" aria-label="UNIFYX - Unity UI integration skill by Ali">
+  <title>UNIFYX - Unity UI integration skill by Ali</title>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#121418"/><stop offset="1" stop-color="#1B1D23"/></linearGradient>
+    <radialGradient id="light" cx="0.5" cy="0.42" r="0.6"><stop offset="0" stop-color="#FFFFFF" stop-opacity="0.05"/><stop offset="1" stop-color="#FFFFFF" stop-opacity="0"/></radialGradient>
+    <linearGradient id="polish" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#F7EEDF"/><stop offset="0.55" stop-color="#E2CBA0"/><stop offset="1" stop-color="#B8925A"/></linearGradient>
+    <linearGradient id="polishW" gradientUnits="userSpaceOnUse" x1="0" y1="125" x2="0" y2="241"><stop offset="0" stop-color="#F7EEDF"/><stop offset="0.55" stop-color="#E2CBA0"/><stop offset="1" stop-color="#B8925A"/></linearGradient>
+    <linearGradient id="ramp" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#F7EEDF"/><stop offset="1" stop-color="#4A3F2E"/></linearGradient>
+    <radialGradient id="glow" cx="0.5" cy="0.5" r="0.5"><stop offset="0" stop-color="#B89B6C" stop-opacity="0.38"/><stop offset="1" stop-color="#B89B6C" stop-opacity="0"/></radialGradient>
+    <clipPath id="cap"><rect x="0" y="125" width="1280" height="116"/></clipPath>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#FFFFFF" stroke-opacity="0.025" stroke-width="1"/></pattern>
+    <pattern id="checker" width="14" height="14" patternUnits="userSpaceOnUse"><rect width="7" height="7" fill="#FFFFFF" fill-opacity="0.03"/><rect x="7" y="7" width="7" height="7" fill="#FFFFFF" fill-opacity="0.03"/></pattern>
+    <filter id="fx" x="-10%" y="-20%" width="120%" height="150%" color-interpolation-filters="sRGB"><feMorphology in="SourceAlpha" operator="dilate" radius="6" result="d6"/><feMorphology in="SourceAlpha" operator="dilate" radius="3" result="d3"/><feComposite in="d6" in2="d3" operator="out" result="ring"/><feFlood flood-color="#B89B6C" flood-opacity="0.95"/><feComposite in2="ring" operator="in" result="ringC"/><feOffset in="d6" dy="7" result="d6o"/><feComposite in="d6o" in2="d6" operator="out" result="dep"/><feFlood flood-color="#4A3F2E"/><feComposite in2="dep" operator="in" result="depC"/><feGaussianBlur in="d6" stdDeviation="7" result="blur"/><feOffset in="blur" dy="12" result="sh"/><feFlood flood-color="#000" flood-opacity="0.45"/><feComposite in2="sh" operator="in" result="shC"/><feMerge><feMergeNode in="shC"/><feMergeNode in="depC"/><feMergeNode in="ringC"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+  </defs>
+
+  <rect width="1280" height="420" rx="20" fill="url(#bg)"/>
+  <rect width="1280" height="420" rx="20" fill="url(#grid)"/>
+  <rect width="1280" height="420" rx="20" fill="url(#light)"/>
+
+  <!-- the input: exported sprites -->
+  <rect x="40.5" y="107.5" width="190" height="151" rx="6" fill="#FFFFFF" fill-opacity="0.025" stroke="#FFFFFF" stroke-opacity="0.10"/>
+  <text x="54" y="127" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="9.5" letter-spacing="3" fill="#FFFFFF" fill-opacity="0.32">SPRITES</text>
+  <text x="216" y="127" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="9.5" letter-spacing="2" fill="#B89B6C" fill-opacity="0.75" text-anchor="end">.PNG</text>
+  <rect x="50.5" y="138.5" width="21" height="19" rx="2" fill="url(#checker)" stroke="#B89B6C" stroke-opacity="0.35" stroke-dasharray="2 3"/>
+  <circle cx="61" cy="148" r="6" fill="#FFFFFF" fill-opacity="0.85"/>
+  <text x="82" y="152" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="10.5" letter-spacing="0.5" fill="#FFFFFF" fill-opacity="0.42">Circle-M</text>
+  <rect x="50.5" y="160.5" width="21" height="19" rx="2" fill="url(#checker)" stroke="#B89B6C" stroke-opacity="0.35" stroke-dasharray="2 3"/>
+  <rect x="55" y="164" width="12" height="12" rx="1" fill="#FFFFFF" fill-opacity="0.85"/>
+  <text x="82" y="174" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="10.5" letter-spacing="0.5" fill="#FFFFFF" fill-opacity="0.42">BoxSprite</text>
+  <rect x="46" y="182" width="178" height="20" rx="3" fill="#B89B6C" fill-opacity="0.16"/>
+  <rect x="50.5" y="182.5" width="21" height="19" rx="2" fill="url(#checker)" stroke="#B89B6C" stroke-opacity="0.35" stroke-dasharray="2 3"/>
+  <rect x="53" y="187.5" width="16" height="9" rx="4.5" fill="url(#polish)" stroke="#4A3F2E"/>
+  <text x="82" y="196" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="10.5" letter-spacing="0.5" fill="#FFFFFF" fill-opacity="0.78">Btn-Play</text>
+  <rect x="50.5" y="204.5" width="21" height="19" rx="2" fill="url(#checker)" stroke="#B89B6C" stroke-opacity="0.35" stroke-dasharray="2 3"/>
+  <circle cx="61" cy="214" r="7" fill="url(#glow)"/><circle cx="61" cy="214" r="3" fill="#B89B6C" fill-opacity="0.5"/>
+  <text x="82" y="218" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="10.5" letter-spacing="0.5" fill="#FFFFFF" fill-opacity="0.42">Glow-M</text>
+  <rect x="50.5" y="226.5" width="21" height="19" rx="2" fill="url(#checker)" stroke="#B89B6C" stroke-opacity="0.35" stroke-dasharray="2 3"/>
+  <rect x="54" y="230" width="14" height="12" rx="2" fill="url(#polish)" stroke="#4A3F2E"/>
+  <text x="82" y="240" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="10.5" letter-spacing="0.5" fill="#FFFFFF" fill-opacity="0.42">Title</text>
+
+  <!-- every letter is a RectTransform: frame and rect-tool handles -->
+  <g fill="url(#checker)"><rect x="262" y="107" width="116" height="152" rx="3"/><rect x="390" y="107" width="116" height="152" rx="3"/><rect x="518" y="107" width="116" height="152" rx="3"/><rect x="646" y="107" width="116" height="152" rx="3"/><rect x="774" y="107" width="116" height="152" rx="3"/><rect x="902" y="107" width="116" height="152" rx="3"/></g>
+  <g fill="none" stroke="#B89B6C" stroke-opacity="0.35" stroke-dasharray="3 5"><rect x="262.5" y="107.5" width="115" height="151" rx="3"/><rect x="390.5" y="107.5" width="115" height="151" rx="3"/><rect x="518.5" y="107.5" width="115" height="151" rx="3"/><rect x="646.5" y="107.5" width="115" height="151" rx="3"/><rect x="774.5" y="107.5" width="115" height="151" rx="3"/><rect x="902.5" y="107.5" width="115" height="151" rx="3"/></g>
+  <g stroke="#B89B6C" stroke-opacity="0.8" stroke-width="1"><rect x="259.5" y="104.5" width="5" height="5" fill="#16181D"/><rect x="259.5" y="180.5" width="5" height="5" fill="#16181D"/><rect x="259.5" y="256.5" width="5" height="5" fill="#16181D"/><rect x="317.5" y="104.5" width="5" height="5" fill="#16181D"/><rect x="317.5" y="256.5" width="5" height="5" fill="#16181D"/><rect x="375.5" y="104.5" width="5" height="5" fill="#16181D"/><rect x="375.5" y="180.5" width="5" height="5" fill="#16181D"/><rect x="375.5" y="256.5" width="5" height="5" fill="#16181D"/><rect x="387.5" y="104.5" width="5" height="5" fill="#16181D"/><rect x="387.5" y="180.5" width="5" height="5" fill="#16181D"/><rect x="387.5" y="256.5" width="5" height="5" fill="#16181D"/><rect x="445.5" y="104.5" width="5" height="5" fill="#16181D"/><rect x="445.5" y="256.5" width="5" height="5" fill="#16181D"/><rect x="503.5" y="104.5" width="5" height="5" fill="#16181D"/><rect x="503.5" y="180.5" width="5" height="5" fill="#16181D"/><rect x="503.5" y="256.5" width="5" height="5" fill="#16181D"/><rect x="515.5" y="104.5" width="5" height="5" fill="#16181D"/><rect x="515.5" y="180.5" width="5" height="5" fill="#16181D"/><rect x="515.5" y="256.5" width="5" height="5" fill="#16181D"/><rect x="573.5" y="104.5" width="5" height="5" fill="#16181D"/><rect x="573.5" y="256.5" width="5" height="5" fill="#16181D"/><rect x="631.5" y="104.5" width="5" height="5" fill="#16181D"/><rect x="631.5" y="180.5" width="5" height="5" fill="#16181D"/><rect x="631.5" y="256.5" width="5" height="5" fill="#16181D"/><rect x="643.5" y="104.5" width="5" height="5" fill="#16181D"/><rect x="643.5" y="180.5" width="5" height="5" fill="#16181D"/><rect x="643.5" y="256.5" width="5" height="5" fill="#16181D"/><rect x="701.5" y="104.5" width="5" height="5" fill="#16181D"/><rect x="701.5" y="256.5" width="5" height="5" fill="#16181D"/><rect x="759.5" y="104.5" width="5" height="5" fill="#16181D"/><rect x="759.5" y="180.5" width="5" height="5" fill="#16181D"/><rect x="759.5" y="256.5" width="5" height="5" fill="#16181D"/><rect x="771.5" y="104.5" width="5" height="5" fill="#16181D"/><rect x="771.5" y="180.5" width="5" height="5" fill="#16181D"/><rect x="771.5" y="256.5" width="5" height="5" fill="#16181D"/><rect x="829.5" y="104.5" width="5" height="5" fill="#16181D"/><rect x="829.5" y="256.5" width="5" height="5" fill="#16181D"/><rect x="887.5" y="104.5" width="5" height="5" fill="#16181D"/><rect x="887.5" y="180.5" width="5" height="5" fill="#16181D"/><rect x="887.5" y="256.5" width="5" height="5" fill="#16181D"/><rect x="899.5" y="104.5" width="5" height="5" fill="#16181D"/><rect x="899.5" y="180.5" width="5" height="5" fill="#16181D"/><rect x="899.5" y="256.5" width="5" height="5" fill="#16181D"/><rect x="957.5" y="104.5" width="5" height="5" fill="#16181D"/><rect x="957.5" y="256.5" width="5" height="5" fill="#16181D"/><rect x="1015.5" y="104.5" width="5" height="5" fill="#16181D"/><rect x="1015.5" y="180.5" width="5" height="5" fill="#16181D"/><rect x="1015.5" y="256.5" width="5" height="5" fill="#16181D"/></g>
+  <!-- N: 9-slice borders -->
+  <g stroke="#B89B6C" stroke-opacity="0.5" stroke-dasharray="2 4"><line x1="426" y1="111" x2="426" y2="255"/><line x1="470" y1="111" x2="470" y2="255"/><line x1="394" y1="150" x2="502" y2="150"/><line x1="394" y1="216" x2="502" y2="216"/></g>
+  <!-- Y: soft glow -->
+  <ellipse cx="832" cy="180" rx="74" ry="66" fill="url(#glow)"/>
+  <!-- X: the mock, a few px off before the fix -->
+  <g clip-path="url(#cap)" fill="none" stroke="#B89B6C" stroke-opacity="0.3" stroke-width="22" transform="translate(7 -6)"><path d="M922 117 L998 249 M998 117 L922 249"/></g>
+
+  <!-- wordmark -->
+  <g filter="url(#fx)"><g clip-path="url(#cap)" fill="none" stroke="url(#polishW)" stroke-width="22" stroke-linecap="butt" stroke-linejoin="miter" stroke-miterlimit="2.5">
+  <path d="M288 125 V230 H352 V125"/>
+  <path d="M416 125 V241 M480 125 V241 M416 131 L480 235"/>
+  <path d="M550 136 H602 M576 136 V230 M550 230 H602"/>
+  <path d="M738 136 H672 V241 M672 182 H726"/>
+  <path d="M792 117 L832 180 L872 117 M832 180 V241"/>
+  <path d="M922 117 L998 249 M998 117 L922 249"/>
+  </g></g>
+  <!-- U: pivot -->
+  <circle cx="320" cy="183" r="6" fill="none" stroke="#16181D" stroke-width="3.5"/><g fill="none" stroke="#B89B6C" stroke-width="1.5"><circle cx="320" cy="183" r="6"/><path d="M308 183 H314 M326 183 H332 M320 171 V177 M320 189 V195"/></g>
+  <!-- I: tint swatch -->
+  <rect x="616.5" y="114.5" width="11" height="11" rx="2" fill="#E2CBA0" stroke="#4A3F2E"/>
+  <!-- F: gradient ramp -->
+  <rect x="748.5" y="114.5" width="7" height="44" rx="2" fill="url(#ramp)" stroke="#4A3F2E"/>
+  <g font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="9.5" letter-spacing="2.5" fill="#FFFFFF" fill-opacity="0.32" text-anchor="middle">
+  <text x="320" y="281">PLACE</text>
+  <text x="320" y="296" fill-opacity="0.2" letter-spacing="1.5">RectTransform</text>
+  <text x="448" y="281">SLICE</text>
+  <text x="448" y="296" fill-opacity="0.2" letter-spacing="1.5">Image · Sliced</text>
+  <text x="576" y="281">TINT</text>
+  <text x="576" y="296" fill-opacity="0.2" letter-spacing="1.5">Image · Color</text>
+  <text x="704" y="281">GRADIENT</text>
+  <text x="704" y="296" fill-opacity="0.2" letter-spacing="1.5">Gradient2</text>
+  <text x="832" y="281">GLOW</text>
+  <text x="832" y="296" fill-opacity="0.2" letter-spacing="1.5">Glow-M</text>
+  <text x="960" y="281">MATCH</text>
+  <text x="960" y="296" fill-opacity="0.2" letter-spacing="1.5">SSIM 0.98</text>
+  </g>
+  <g stroke="#B89B6C" stroke-opacity="0.8" fill="none"><line x1="236" y1="183" x2="250" y2="183"/><path d="M247 179 L254 183 L247 187"/><line x1="1026" y1="183" x2="1040" y2="183"/><path d="M1037 179 L1044 183 L1037 187"/></g>
+
+  <!-- the output: a prefab hierarchy -->
+  <rect x="1052.5" y="107.5" width="188" height="151" rx="6" fill="#FFFFFF" fill-opacity="0.025" stroke="#FFFFFF" stroke-opacity="0.10"/>
+  <text x="1066" y="127" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="9.5" letter-spacing="3" fill="#FFFFFF" fill-opacity="0.32">HIERARCHY</text>
+  <text x="1226" y="127" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="9.5" letter-spacing="2" fill="#B89B6C" fill-opacity="0.75" text-anchor="end">.PREFAB</text>
+  <path d="M1062 144 l3.5 4 l3.5 -4" fill="none" stroke="#FFFFFF" stroke-opacity="0.45"/>
+  <rect x="1072.5" y="140.5" width="10" height="10" rx="2" fill="url(#polish)" stroke="#B89B6C" stroke-opacity="0.6"/>
+  <text x="1089" y="149.5" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="10.5" letter-spacing="0.5" fill="#FFFFFF" fill-opacity="0.78">Popup</text>
+  <line x1="1070" y1="165" x2="1077" y2="165" stroke="#FFFFFF" stroke-opacity="0.15"/>
+  <rect x="1086.5" y="159.5" width="10" height="10" rx="2" fill="none" stroke="#B89B6C" stroke-opacity="0.6"/>
+  <text x="1103" y="168.5" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="10.5" letter-spacing="0.5" fill="#FFFFFF" fill-opacity="0.42">Bg</text>
+  <line x1="1070" y1="184" x2="1077" y2="184" stroke="#FFFFFF" stroke-opacity="0.15"/>
+  <rect x="1086.5" y="178.5" width="10" height="10" rx="2" fill="none" stroke="#B89B6C" stroke-opacity="0.6"/>
+  <text x="1103" y="187.5" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="10.5" letter-spacing="0.5" fill="#FFFFFF" fill-opacity="0.42">Title</text>
+  <rect x="1058" y="194" width="178" height="18" rx="3" fill="#B89B6C" fill-opacity="0.16"/>
+  <line x1="1070" y1="203" x2="1077" y2="203" stroke="#FFFFFF" stroke-opacity="0.15"/>
+  <rect x="1086.5" y="197.5" width="10" height="10" rx="2" fill="none" stroke="#B89B6C" stroke-opacity="0.6"/>
+  <text x="1103" y="206.5" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="10.5" letter-spacing="0.5" fill="#FFFFFF" fill-opacity="0.78">Btn-Play</text>
+  <line x1="1084" y1="222" x2="1091" y2="222" stroke="#FFFFFF" stroke-opacity="0.15"/>
+  <rect x="1100.5" y="216.5" width="10" height="10" rx="2" fill="none" stroke="#B89B6C" stroke-opacity="0.6"/>
+  <text x="1117" y="225.5" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="10.5" letter-spacing="0.5" fill="#FFFFFF" fill-opacity="0.42">Glow</text>
+  <line x1="1084" y1="241" x2="1091" y2="241" stroke="#FFFFFF" stroke-opacity="0.15"/>
+  <rect x="1100.5" y="235.5" width="10" height="10" rx="2" fill="none" stroke="#B89B6C" stroke-opacity="0.6"/>
+  <text x="1117" y="244.5" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="10.5" letter-spacing="0.5" fill="#FFFFFF" fill-opacity="0.42">Label</text>
+
+  <g font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="12" letter-spacing="3.5" fill="#B3B7BF">
+    <text x="577" y="344" text-anchor="end">SPRITES</text>
+    <line x1="595" y1="340" x2="679" y2="340" stroke="#B89B6C" stroke-opacity="0.8"/>
+    <path d="M678 336 L685 340 L678 344" fill="none" stroke="#B89B6C" stroke-opacity="0.8"/>
+    <text x="703" y="344">PREFAB</text>
+  </g>
+  <text x="640" y="382" text-anchor="middle" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="12" letter-spacing="6" fill="#8B9099" fill-opacity="0.75">UNITY UI INTEGRATION SKILL BY ALI</text>
+</svg>
